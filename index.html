@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Data Analyst Portfolio</title>
+
+<style>
+:root {
+  --bg: #f1f5f9;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --accent: #1af20f;
+  --text: #0f172a;
+  --subtext: #64748b;
+  --border: #e2e8f0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--subtext);
+  font-weight: 500;
+}
+.nav a:hover {
+  color: var(--primary);
+}
+
+/* HERO */
+.hero {
+  padding: 80px 50px;
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.hero p {
+  color: var(--subtext);
+  max-width: 500px;
+  margin-top: 10px;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 50px;
+}
+
+.section h2 {
+  margin-bottom: 25px;
+}
+
+/* PROJECT GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  transition: 0.25s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(37,99,235,0.15);
+}
+
+.card h3 {
+  margin: 0 0 6px;
+}
+.card p {
+  color: var(--subtext);
+  font-size: 14px;
+}
+
+/* TAGS */
+.tag {
+  display: inline-block;
+  font-size: 12px;
+  background: #e0f2fe;
+  color: #069def;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+  margin-right: 5px;
+}
+
+/* SKILLS */
+.skills span {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 7px 12px;
+  border-radius: 8px;
+  margin: 6px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+/* CONTACT */
+.contact div {
+  margin: 8px 0;
+  color: var(--subtext);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--subtext);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+  <b>Tarique Anwar</b>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="about">
+  <h1>Hi, I'm Tarique Anwar 📊</h1>
+  <p>I transform raw data into actionable insights using SQL, Python, and visualization tools.</p>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Sales Dashboard</h3>
+      <p>Built dashboard to track KPIs and improved reporting efficiency by 30%.</p>
+      <span class="tag">Excel</span>
+      <span class="tag">Power BI</span>
+    </div>
+
+    <div class="card">
+      <h3>Customer Analysis</h3>
+      <p>Analyzed customer behavior and improved retention strategy.</p>
+      <span class="tag">SQL</span>
+      <span class="tag">Data Cleaning</span>
+    </div>
+
+    <div class="card">
+      <h3>Python Analysis</h3>
+      <p>Used Pandas to analyze trends and visualize insights.</p>
+      <span class="tag">Python</span>
+      <span class="tag">Pandas</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Excel</span>
+    <span>SQL</span>
+    <span>Python</span>
+    <span>Power BI</span>
+    <span>Tableau</span>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div>Email: your@email.com</div>
+    <div>LinkedIn: yourprofile</div>
+    <div>GitHub: yourgithub</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 Your Name
+</div>
+
+</body>
+</html>
